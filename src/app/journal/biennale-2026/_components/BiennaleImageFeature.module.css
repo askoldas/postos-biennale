@@ -1,0 +1,62 @@
+.feature {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  background: #050505;
+}
+
+.parallax {
+  height: clamp(620px, 92vh, 980px);
+}
+
+.parallaxLayer {
+  position: absolute;
+  inset: 0;
+  height: calc(100% + 820px);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  will-change: transform;
+}
+
+.static {
+  height: clamp(620px, 108vh, 1180px);
+}
+
+.staticLayer {
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+}
+
+@media (max-width: 900px) {
+  .parallax {
+    height: 760px;
+  }
+
+  .parallaxLayer {
+    height: calc(100% + 160px);
+    background-position: center top;
+  }
+
+  .static {
+    height: 820px;
+  }
+}
+
+@media (max-width: 640px) {
+  .parallax {
+    height: 680px;
+  }
+
+  .parallaxLayer {
+    height: calc(100% + 130px);
+    background-position: center top;
+  }
+
+  .static {
+    height: 720px;
+  }
+}

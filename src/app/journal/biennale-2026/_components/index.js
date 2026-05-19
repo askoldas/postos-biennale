@@ -1,0 +1,8 @@
+export { default as BiennaleOpening } from './BiennaleOpening'
+export { default as BiennaleHero } from './BiennaleHero'
+export { default as BiennaleImageFeature } from './BiennaleImageFeature'
+export { default as BiennaleIntro } from './BiennaleIntro'
+export { default as BiennaleVideoSection } from './BiennaleVideoSection'
+export { default as BiennaleAttentionSection } from './BiennaleAttentionSection'
+export { default as BiennaleArticleSection } from './BiennaleArticleSection'
+export { default as BiennaleFinale } from './BiennaleFinale'

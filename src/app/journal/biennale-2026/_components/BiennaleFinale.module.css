@@ -1,0 +1,87 @@
+.finale {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 72% 18%, rgba(245, 239, 230, 0.045), transparent 34%),
+    linear-gradient(180deg, #080808 0%, #050505 100%);
+}
+
+.content {
+  width: min(100% - 32px, 980px);
+  margin: 0 auto;
+  padding: clamp(90px, 14vw, 180px) 0;
+}
+
+.content:last-child {
+  padding-top: clamp(72px, 10vw, 130px);
+}
+
+.kicker {
+  display: inline-flex;
+  width: fit-content;
+  margin-bottom: 18px;
+  color: rgba(245, 239, 230, 0.58);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.content h2 {
+  margin: 0 0 26px;
+  color: #fff8ee;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(38px, 5.4vw, 84px);
+  font-weight: 400;
+  letter-spacing: -0.055em;
+  line-height: 0.96;
+}
+
+.intro {
+  max-width: 760px;
+  margin: 0;
+  color: rgba(245, 239, 230, 0.76);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(18px, 1.45vw, 22px);
+  line-height: 1.75;
+}
+
+.questions {
+  margin-top: clamp(28px, 4vw, 54px);
+}
+
+.questions p {
+  margin: 0;
+  color: rgba(255, 248, 238, 0.92);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(28px, 4.4vw, 68px);
+  letter-spacing: -0.045em;
+  line-height: 1.04;
+}
+
+.questions p + p {
+  margin-top: 14px;
+}
+
+.content blockquote {
+  max-width: 900px;
+  margin: 0;
+  color: #fff8ee;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(38px, 6.5vw, 94px);
+  font-weight: 400;
+  letter-spacing: -0.058em;
+  line-height: 0.97;
+}
+
+@media (max-width: 640px) {
+  .content {
+    width: min(100% - 24px, 980px);
+  }
+
+  .content blockquote {
+    font-size: clamp(36px, 12vw, 62px);
+  }
+}
