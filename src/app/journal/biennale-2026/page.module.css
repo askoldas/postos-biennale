@@ -4,3 +4,11 @@
   background: #0b0b0b;
   color: #f5efe6;
 }
+
+.articleStack {
+  position: relative;
+  z-index: 2;
+  margin-top: 0;
+  background: #0b0b0b;
+  box-shadow: 0 -80px 160px rgba(0, 0, 0, 0.68);
+}

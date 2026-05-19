@@ -23,6 +23,8 @@ export default function BiennalePage() {
   return (
     <main className={styles.page}>
       <BiennaleOpening />
+
+      <div className={styles.articleStack}>
       <BiennaleHero />
       <BiennaleImageFeature type="blackWhite" />
       <BiennaleIntro />
@@ -34,6 +36,7 @@ export default function BiennalePage() {
       ))}
 
       <BiennaleFinale />
+      </div>
     </main>
   )
 }
